@@ -1,0 +1,18 @@
+# Obsidian workspace files (local settings, not shared)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/plugins/
+.obsidian/cache
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
